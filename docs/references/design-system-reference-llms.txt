@@ -1,0 +1,1 @@
+Use simple, Windows-friendly, operator-focused UI language.

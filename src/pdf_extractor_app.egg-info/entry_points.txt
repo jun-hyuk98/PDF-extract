@@ -1,0 +1,2 @@
+[console_scripts]
+pdf-extractor-app = pdf_extractor_app.app:main

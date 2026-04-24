@@ -1,0 +1,16 @@
+"""Domain constants shared across the application."""
+
+from __future__ import annotations
+
+DEFAULT_LANGUAGE = "ko"
+SUPPORTED_LANGUAGES = ("ko", "en")
+EXPECTED_POINT_COUNT = 49
+POINT_START_ROW = 4
+POINT_END_ROW = 52
+BLANK_START_ROW = 4
+BLANK_END_ROW = 32
+BLANK_RANGE = "E4:E32"
+POINT_RANGE = "O4:O52"
+VALUE_RANGE = "P4:P52"
+POINT_VALUES = tuple(range(1, EXPECTED_POINT_COUNT + 1))
+EXCEL_SHEET_NAME_MAX_LENGTH = 31
